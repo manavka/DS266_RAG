@@ -1,0 +1,26 @@
+{
+  "run_name": "r32_attn_3epochs",
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "learning_rate": 0.0002,
+  "num_train_epochs": 3,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "lr_scheduler_type": "cosine",
+  "weight_decay": 0.0,
+  "max_grad_norm": 0.3,
+  "optim": "paged_adamw_8bit",
+  "max_seq_len": 1536,
+  "max_answer_tokens": 256,
+  "answer_only_loss": true,
+  "seed": 42,
+  "output_dir": "lora_runs"
+}
