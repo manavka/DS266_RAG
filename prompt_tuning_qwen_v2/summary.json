@@ -1,0 +1,16 @@
+{
+  "BLEU": 0.0704,
+  "ROUGE-1": 0.381,
+  "ROUGE-2": 0.165,
+  "ROUGE-L": 0.2931,
+  "METEOR": 0.2702,
+  "ST_SIMILARITY": 0.7589,
+  "BLEU_std": 0.0975,
+  "ROUGE-1_std": 0.1384,
+  "ROUGE-2_std": 0.1322,
+  "ROUGE-L_std": 0.1363,
+  "METEOR_std": 0.1512,
+  "ST_SIMILARITY_std": 0.1403,
+  "n_eval": 2313,
+  "eval_runtime_sec": 4678.3
+}
