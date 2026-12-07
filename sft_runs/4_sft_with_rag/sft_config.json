@@ -1,0 +1,18 @@
+{
+  "run_name": "4_sft_with_rag",
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "learning_rate": 1e-05,
+  "num_train_epochs": 1.0,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "warmup_ratio": 0.05,
+  "lr_scheduler_type": "cosine",
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "optim": "adafactor",
+  "max_seq_len": 1536,
+  "max_answer_tokens": 256,
+  "answer_only_loss": true,
+  "seed": 42,
+  "output_dir": "/content/drive/My Drive/sft_runs"
+}
